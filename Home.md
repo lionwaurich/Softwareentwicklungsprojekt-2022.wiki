@@ -2,7 +2,7 @@
 
 ***
 TU-Bergakademie Freiberg\
-Lion Waurich 
+Lion Waurich\
 Caio Marcas Menz
 ***
 
