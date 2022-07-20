@@ -10,8 +10,8 @@ Diese Seite dient als überblick unseres Projektes. Eine Zusammenfassung unseres
 
 
 ***
-|TU-Bergakademie Freiberg|
-|Lion Waurich\
+|Hochschule| |TU-Bergakademie Freiberg|
+|Autoren | |Lion Waurich\
 Caio Marcas Menz|
 ***
 
