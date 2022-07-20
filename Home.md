@@ -1,7 +1,6 @@
 # Dokumentation des Softwareentwicklungsprojektes
-***
+`***
 TU-Bergakademie Freiberg
 Lion Waurich 
-Caio M
-
-***
+Caio Marcas Menz
+***`
