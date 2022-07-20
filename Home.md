@@ -1,6 +1,6 @@
 # Dokumentation des Softwareentwicklungsprojektes
 
-## Diese Dokumentation dient dem Überblick des gesamten Projektes
+* Diese Dokumentation dient dem Überblick des gesamten Projektes
 
 Die 
 
