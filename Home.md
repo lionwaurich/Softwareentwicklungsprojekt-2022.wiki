@@ -1,6 +1,10 @@
 # Dokumentation des Softwareentwicklungsprojektes
 
-* Diese Dokumentation dient dem Überblick des gesamten Projektes
+Willkommen auf der Wiki Seite unseres Softwareentwicklungsprojektes
+
+Diese Seite dient als überblick unseres Projektes. Eine Zusammenfassung unseres Projektes können erreichen sie [hier](/README.md). Unsere Intention ist es, die Daten der Sensoren  Zur Übersichtlichkeit wird die Dokumentation in die folgenden Unterseiten unterteilt:
+
+
 
 Die 
 
