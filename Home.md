@@ -11,12 +11,4 @@ Zur Übersichtlichkeit wird die Dokumentation in die folgenden Unterseiten unter
 * [Raspberry Pi Prozessentwicklung](https://github.com/Lion127/Softwareentwicklungsprojekt-2022/blob/main/00Raspberry%20Pi.md)
 * [Software Prozessentwicklung](https://github.com/Lion127/Softwareentwicklungsprojekt-2022/blob/main/01Programmentwicklung.md)
 
-<br/>
-<br/>
-<br/>
-
-| **Hochschule**          | Technische Universität Bergakademie Freiberg 
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|                                                                                                                                                   
-| **Autoren**              | Lion Waurich (65695) / Caio Marcas Menz (66654)                           
-
 
