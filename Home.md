@@ -1,7 +1,7 @@
 # Dokumentation des Softwareentwicklungsprojektes
 <br/>
 
-***Willkommen auf der Wiki Seite unseres Softwareentwicklungsprojektes!***
+**Willkommen auf der Wiki Seite unseres Softwareentwicklungsprojektes!**
 
 Diese Seite dient als überblick unseres Projektes. Eine Zusammenfassung können sie [hier](https://github.com/Lion127/Softwareentwicklungsprojekt-2022/blob/main/README.md) erreichen. Unsere Intention ist es, Eingebettete Systeme mit Softwareentwicklung zu kombinieren. Das Programm wird Objektorientiert in <br/> C-Sharp auf dem Raspberry Pi Implementiert. Dies steigert die Effizienz und Flexibilität des Programmes. An den Raspberry Pi werden periphere Geräte angeschlossen. Die Sensoren sollen Daten aus der Umwelt aufnehmen und Visuell sowie Akustisch wiedergeben.
 
